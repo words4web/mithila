@@ -1,0 +1,124 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "menu": "Menu",
+    "contact": "Contact",
+    "order": "Order",
+    "book": "Book",
+    "bookTable": "Book A Table"
+  },
+  "hero": {
+    "badge": "Dotonbori, Osaka • Authentic Indian Cuisine",
+    "titlePrefix": "Flavors of",
+    "titleHighlight": "India,",
+    "titleSuffix": "Crafted for Osaka.",
+    "subtitle": "Tandoori, Curries & Heritage Recipes in the Heart of Dotonbori.",
+    "bookCta": "Book A Table",
+    "takeawayCta": "Take Away & Delivery",
+    "badge1Title": "100% Authentic",
+    "badge1Sub": "Indian Chefs & Spices",
+    "badge2Title": "Dotonbori, Osaka",
+    "badge2Sub": "Dine-In & Take Away"
+  },
+  "status": {
+    "openNow": "Open Now • Closes {time} JST",
+    "closedNow": "Closed • Opens {time} AM JST"
+  },
+  "menu": {
+    "eyebrow": "Food Menu",
+    "title": "Explore Our Dishes",
+    "addTakeaway": "Take Away",
+    "added": "Added",
+    "prev": "« Prev",
+    "next": "Next »",
+    "pageOf": "Page {page} of {total}",
+    "tabs": {
+      "All": { "label": "All", "subtitle": "Popular" },
+      "Special": { "label": "Special", "subtitle": "Chef" },
+      "Lunch": { "label": "Lunch", "subtitle": "Daytime" },
+      "Dinner": { "label": "Dinner", "subtitle": "Evening" },
+      "Beverages": { "label": "Beverages", "subtitle": "Drinks" },
+      "Deserts": { "label": "Deserts", "subtitle": "Sweet" }
+    }
+  },
+  "about": {
+    "eyebrow": "About Us",
+    "title": "Welcome to Mithila Restaurant",
+    "story": "Our motto is to make Indian food more accessible and fashionable. We serve authentic Indian food cooked by Indian chefs trained in India, paired with a warm, curated interior and tableware in the heart of Dotonbori, Osaka.",
+    "yearsEyebrow": "Years of",
+    "yearsLabel": "Experience",
+    "chefsEyebrow": "Popular",
+    "chefsLabel": "Master Chefs",
+    "readMore": "Read More",
+    "highlights": {
+      "chefsTitle": "Trained in India",
+      "chefsDesc": "Every dish is crafted by experienced Indian chefs using traditional techniques.",
+      "spicesTitle": "Freshly Ground Spices",
+      "spicesDesc": "Aromatic whole spices roasted and blended daily for authentic flavor.",
+      "hospitalityTitle": "Dotonbori Hospitality",
+      "hospitalityDesc": "Warm, curated interior & tableware in the heart of Osaka."
+    }
+  },
+  "booking": {
+    "eyebrow": "Reservation",
+    "title": "Book A Table Online",
+    "name": "Your Name",
+    "phone": "Your Phone No.",
+    "email": "Your Email",
+    "dateTime": "Date & Time",
+    "people": "No. of Guests",
+    "person": "Person",
+    "peoplePlural": "People",
+    "specialRequest": "Special Request (Optional)",
+    "specialPlaceholder": "Allergies, seating preference, etc.",
+    "submit": "Book Now"
+  },
+  "contact": {
+    "eyebrow": "Contact Us",
+    "title": "Contact For Any Query",
+    "bookingEmail": "Booking & Enquiries",
+    "phone": "Phone",
+    "address": "Address",
+    "name": "Your Name",
+    "email": "Your Email",
+    "subject": "Subject",
+    "message": "Message",
+    "messagePlaceholder": "Leave a message here",
+    "submit": "Send Message"
+  },
+  "takeaway": {
+    "emptyTitle": "Your Take Away Cart is Empty",
+    "emptySubtitle": "Browse our menu and click \"Take Away\" on any dish to start your pickup order.",
+    "browseMenu": "Browse Menu",
+    "orderSummary": "Order Summary",
+    "each": "each",
+    "total": "Total",
+    "pickupDetails": "Pickup & Payment Details",
+    "name": "Your Name",
+    "phone": "Phone No.",
+    "email": "Email",
+    "pickupTime": "Pickup Date & Time",
+    "notes": "Special Instructions (Optional)",
+    "paymentMethod": "Payment Method",
+    "payCounter": "Pay at Counter",
+    "payPaypal": "Pay with PayPal",
+    "confirmCounter": "Confirm Take Away Order"
+  },
+  "footer": {
+    "contact": "Contact",
+    "opening": "Opening",
+    "location": "Location",
+    "weekdays": "Monday - Saturday",
+    "sunday": "Sunday",
+    "rights": "All Rights Reserved.",
+    "developedBy": "Developed by",
+    "openMaps": "Open in Google Maps →"
+  },
+  "notFound": {
+    "title": "Page Not Found",
+    "subtitle": "The page you are looking for might have been moved or does not exist.",
+    "backHome": "Back to Home",
+    "viewMenu": "View Menu"
+  }
+}

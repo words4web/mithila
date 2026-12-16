@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Next.js
+.next/
+out/
+build/
+next-env.d.ts
+*.tsbuildinfo
+
+# Environment variables
+.env*
+!.env.example
+
+# Legacy site & local docs
+public_html/
+TODO.md
+AGENTS.md
+
+# OS / Misc
+.DS_Store
+*.log

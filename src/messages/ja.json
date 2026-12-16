@@ -1,0 +1,124 @@
+{
+  "nav": {
+    "home": "ホーム",
+    "about": "当店について",
+    "menu": "メニュー",
+    "contact": "お問い合わせ",
+    "order": "注文",
+    "book": "予約",
+    "bookTable": "席を予約"
+  },
+  "hero": {
+    "badge": "大阪・道頓堀 • 本格インド料理",
+    "titlePrefix": "本場",
+    "titleHighlight": "インドの味わい",
+    "titleSuffix": "を大阪で。",
+    "subtitle": "大阪・道頓堀の中心で楽しむ、タンドール料理・本格カレーと伝統の味。",
+    "bookCta": "席を予約する",
+    "takeawayCta": "テイクアウト & デリバリー",
+    "badge1Title": "100% 本格派",
+    "badge1Sub": "インド人シェフ＆スパイス",
+    "badge2Title": "大阪・道頓堀",
+    "badge2Sub": "店内飲食＆テイクアウト"
+  },
+  "status": {
+    "openNow": "営業中 • {time} JST 閉店",
+    "closedNow": "営業時間外 • {time} AM JST 開店"
+  },
+  "menu": {
+    "eyebrow": "フードメニュー",
+    "title": "お品書き",
+    "addTakeaway": "テイクアウト",
+    "added": "追加済み",
+    "prev": "« 前へ",
+    "next": "次へ »",
+    "pageOf": "{page} / {total} ページ",
+    "tabs": {
+      "All": { "label": "すべて", "subtitle": "人気" },
+      "Special": { "label": "スペシャル", "subtitle": "シェフ" },
+      "Lunch": { "label": "ランチ", "subtitle": "昼" },
+      "Dinner": { "label": "ディナー", "subtitle": "夜" },
+      "Beverages": { "label": "ドリンク", "subtitle": "飲み物" },
+      "Deserts": { "label": "デザート", "subtitle": "甘味" }
+    }
+  },
+  "about": {
+    "eyebrow": "当店について",
+    "title": "ミティラーレストランへようこそ",
+    "story": "インド料理をより身近でスタイリッシュに楽しんでいただくことが私たちのモットーです。大阪・道頓堀の中心で、本場インドで修行したシェフによる本格インド料理と厳選された空間をご提供します。",
+    "yearsEyebrow": "実績",
+    "yearsLabel": "年の経験",
+    "chefsEyebrow": "熟練の",
+    "chefsLabel": "マスターシェフ",
+    "readMore": "詳しく見る",
+    "highlights": {
+      "chefsTitle": "本場インドで修行",
+      "chefsDesc": "すべての料理は経験豊富なインド人シェフが伝統的な技法で調理しています。",
+      "spicesTitle": "挽きたてスパイス",
+      "spicesDesc": "香り豊かなホールスパイスを毎日焙煎・ブレンドし、本場の味をお届けします。",
+      "hospitalityTitle": "道頓堀のおもてなし",
+      "hospitalityDesc": "大阪・道頓堀の中心で、温かみのある厳選された空間と器をご用意しています。"
+    }
+  },
+  "booking": {
+    "eyebrow": "ご予約",
+    "title": "オンライン席予約",
+    "name": "お名前",
+    "phone": "電話番号",
+    "email": "メールアドレス",
+    "dateTime": "ご希望日時",
+    "people": "人数",
+    "person": "名",
+    "peoplePlural": "名",
+    "specialRequest": "ご要望（任意）",
+    "specialPlaceholder": "アレルギーや席のご希望など",
+    "submit": "予約する"
+  },
+  "contact": {
+    "eyebrow": "お問い合わせ",
+    "title": "お気軽にお問い合わせください",
+    "bookingEmail": "予約・お問い合わせ",
+    "phone": "電話番号",
+    "address": "住所",
+    "name": "お名前",
+    "email": "メールアドレス",
+    "subject": "件名",
+    "message": "メッセージ",
+    "messagePlaceholder": "お問い合わせ内容をご入力ください",
+    "submit": "送信する"
+  },
+  "takeaway": {
+    "emptyTitle": "テイクアウトカートは空です",
+    "emptySubtitle": "メニューからお好きな料理の「テイクアウト」をクリックしてご注文ください。",
+    "browseMenu": "メニューを見る",
+    "orderSummary": "ご注文内容",
+    "each": "1個",
+    "total": "合計",
+    "pickupDetails": "受取・お支払い情報",
+    "name": "お名前",
+    "phone": "電話番号",
+    "email": "メールアドレス",
+    "pickupTime": "受取希望日時",
+    "notes": "ご要望（任意）",
+    "paymentMethod": "お支払い方法",
+    "payCounter": "店頭でお支払い",
+    "payPaypal": "PayPalでお支払い",
+    "confirmCounter": "テイクアウト注文を確定"
+  },
+  "footer": {
+    "contact": "お問い合わせ",
+    "opening": "営業時間",
+    "location": "アクセス",
+    "weekdays": "月曜日 - 土曜日",
+    "sunday": "日曜日",
+    "rights": "All Rights Reserved.",
+    "developedBy": "開発元:",
+    "openMaps": "Google マップで開く →"
+  },
+  "notFound": {
+    "title": "ページが見つかりません",
+    "subtitle": "お探しのページは移動または削除された可能性があります。",
+    "backHome": "ホームに戻る",
+    "viewMenu": "メニューを見る"
+  }
+}
