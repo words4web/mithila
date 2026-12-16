@@ -2,6 +2,7 @@
 
 import { useState, type FormEvent } from "react";
 import { useRouter } from "next/navigation";
+import { useTranslations } from "next-intl";
 import { PayPalButtons, PayPalScriptProvider } from "@paypal/react-paypal-js";
 import { takeawaySchema } from "@/lib/validations";
 import { Input } from "./ui/Input";
@@ -22,6 +23,7 @@ export function TakeawayForm({
   onSuccess,
 }: TakeawayFormProps) {
   const router = useRouter();
+  const t = useTranslations("takeaway");
   const [orderType, setOrderType] = useState<OrderType>("pickup");
   const [deliveryAddress, setDeliveryAddress] = useState("");
   const [name, setName] = useState("");
@@ -107,7 +109,7 @@ export function TakeawayForm({
   return (
     <div className="rounded-xl border border-slate-200 bg-white p-6 shadow-xs lg:col-span-6 lg:self-start">
       <h2 className="font-serif text-2xl font-bold text-primary">
-        {orderType === "delivery" ? "Delivery Details" : "Pickup Details"}
+        {orderType === "delivery" ? t("deliveryDetails") : t("pickupDetails")}
       </h2>
       <div className="mt-4 grid grid-cols-2 gap-3">
         <button
@@ -121,7 +123,7 @@ export function TakeawayForm({
               ? "border-primary bg-primary text-white"
               : "border-slate-300 bg-white text-slate-700 hover:border-primary/50"
           }`}>
-          Take Away / Pickup
+          {t("pickupOption")}
         </button>
         <button
           type="button"
@@ -134,7 +136,7 @@ export function TakeawayForm({
               ? "border-primary bg-primary text-white"
               : "border-slate-300 bg-white text-slate-700 hover:border-primary/50"
           }`}>
-          Home Delivery
+          {t("deliveryOption")}
         </button>
       </div>
 

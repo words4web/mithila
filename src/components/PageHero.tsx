@@ -13,6 +13,7 @@ export function PageHero({ page }: PageHeroProps) {
   const tContact = useTranslations("contact");
   const tBooking = useTranslations("booking");
   const tHero = useTranslations("hero");
+  const tPageHero = useTranslations("pageHero");
 
   const labels: Record<
     PageHeroProps["page"],
@@ -21,27 +22,27 @@ export function PageHero({ page }: PageHeroProps) {
     about: {
       title: tAbout("eyebrow"),
       breadcrumb: tNav("about"),
-      subtitle: "Authentic Indian heritage & hospitality in the heart of Osaka",
+      subtitle: tPageHero("aboutSubtitle"),
     },
     menu: {
       title: tMenu("eyebrow"),
       breadcrumb: tNav("menu"),
-      subtitle: "Traditional curries, tandoori classics & handcrafted breads",
+      subtitle: tPageHero("menuSubtitle"),
     },
     contact: {
       title: tContact("eyebrow"),
       breadcrumb: tNav("contact"),
-      subtitle: "Visit us in Dotonbori or reach out for private dining",
+      subtitle: tPageHero("contactSubtitle"),
     },
     booking: {
       title: tBooking("title"),
       breadcrumb: tNav("book"),
-      subtitle: "Reserve your table for an unforgettable dining experience",
+      subtitle: tPageHero("bookingSubtitle"),
     },
     takeaway: {
       title: tNav("order"),
       breadcrumb: tNav("order"),
-      subtitle: "Freshly prepared in Dotonbori — Take Away or Home Delivery",
+      subtitle: tPageHero("orderSubtitle"),
     },
   };
 

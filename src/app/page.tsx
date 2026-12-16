@@ -15,24 +15,24 @@ export default function HomePage() {
 
       <RevealOnScroll>
         <section className="bg-primary py-16 text-white sm:py-20">
-          <div className="mx-auto max-w-[1440px] px-4 sm:px-6 lg:px-8">
-            <div className="grid items-center gap-10 lg:grid-cols-12">
-              <div className="relative h-full min-h-[480px] overflow-hidden rounded-xl border border-accent/30 shadow-xl lg:col-span-7 lg:min-h-[580px]">
+          <div className="mx-auto w-full max-w-[1440px] px-4 sm:px-6 lg:px-8">
+            <div className="grid items-stretch gap-6 lg:grid-cols-12 lg:gap-0">
+              <div className="relative min-h-[420px] w-full overflow-hidden rounded-xl border border-accent/30 shadow-xl lg:col-span-7 lg:min-h-0 lg:rounded-r-none">
                 <video
                   src="/videos/reservation.mp4"
                   autoPlay
                   loop
                   muted
                   playsInline
-                  className="h-full min-h-[480px] w-full object-cover lg:min-h-[580px]"
+                  className="absolute inset-0 h-full w-full object-cover"
                 />
               </div>
-              <div className="rounded-xl bg-white p-6 text-slate-900 shadow-xl sm:p-8 lg:col-span-5">
+              <div className="w-full rounded-xl bg-white p-5 text-slate-900 shadow-xl sm:p-6 lg:col-span-5 lg:rounded-l-none">
                 <SectionHeading
                   eyebrow="Reservation"
                   title="Book A Table Online"
                   align="left"
-                  className="mb-6"
+                  className="mb-4"
                 />
                 <BookingForm />
               </div>

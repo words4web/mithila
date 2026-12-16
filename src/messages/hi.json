@@ -88,8 +88,8 @@
     "submit": "संदेश भेजें"
   },
   "takeaway": {
-    "emptyTitle": "आपका टेक अवे कार्ट खाली है",
-    "emptySubtitle": "पिकअप ऑर्डर शुरू करने के लिए मेनू से किसी भी व्यंजन पर \"टेक अवे\" क्लिक करें।",
+    "emptyTitle": "आपका टेक अवे या डिलीवरी कार्ट खाली है",
+    "emptySubtitle": "पिकअप या डिलीवरी ऑर्डर शुरू करने के लिए मेनू से किसी भी व्यंजन को जोड़ें।",
     "browseMenu": "मेनू देखें",
     "orderSummary": "ऑर्डर सारांश",
     "each": "प्रति",
@@ -103,7 +103,35 @@
     "paymentMethod": "भुगतान का तरीका",
     "payCounter": "काउंटर पर भुगतान",
     "payPaypal": "PayPal से भुगतान",
-    "confirmCounter": "टेक अवे ऑर्डर कन्फर्म करें"
+    "confirmCounter": "टेक अवे ऑर्डर कन्फर्म करें",
+    "deliveryDetails": "डिलीवरी विवरण",
+    "pickupOption": "टेक अवे / पिकअप",
+    "deliveryOption": "होम डिलीवरी",
+    "deliveryTime": "डिलीवरी तारीख और समय",
+    "deliveryAddress": "डिलीवरी का पता",
+    "deliveryAddressPlaceholder": "बिल्डिंग का नाम, कमरा नंबर, गली, ओसाका...",
+    "payCod": "कैश ऑन डिलीवरी",
+    "confirmDelivery": "डिलीवरी ऑर्डर कन्फर्म करें"
+  },
+  "orderTracking": {
+    "loading": "आपके ऑर्डर की स्थिति लोड हो रही है...",
+    "notFound": "ऑर्डर नहीं मिला",
+    "backToOrder": "ऑर्डर पेज पर वापस जाएं",
+    "thankYou": "धन्यवाद,",
+    "orderId": "ऑर्डर आईडी:",
+    "orderStatus": "ऑर्डर की स्थिति",
+    "stepReceived": "ऑर्डर प्राप्त हुआ",
+    "stepPreparing": "तैयार हो रहा है",
+    "stepOutForDelivery": "डिलीवरी के लिए निकला",
+    "stepCompleted": "पूर्ण हुआ",
+    "returnHome": "होम पर लौटें"
+  },
+  "pageHero": {
+    "aboutSubtitle": "ओसाका के दिल में प्रामाणिक भारतीय विरासत और आतिथ्य",
+    "menuSubtitle": "पारंपरिक करी, तंदूरी व्यंजन और हाथ से बनी रोटियाँ",
+    "contactSubtitle": "दोतोनबोरी में हमसे मिलें या प्राइवेट डाइनिंग के लिए संपर्क करें",
+    "bookingSubtitle": "एक अविस्मरणीय भोजन अनुभव के लिए अपनी टेबल बुक करें",
+    "orderSubtitle": "दोतोनबोरी में ताज़ा तैयार — टेक अवे या होम डिलीवरी"
   },
   "footer": {
     "contact": "संपर्क",
@@ -112,7 +140,7 @@
     "weekdays": "सोमवार - शनिवार",
     "sunday": "रविवार",
     "rights": "सर्वाधिकार सुरक्षित।",
-    "developedBy": "निर्माता:",
+    "developedBy": "डिज़ाइन और विकास:",
     "openMaps": "Google Maps में खोलें →"
   },
   "notFound": {

@@ -88,8 +88,8 @@
     "submit": "Send Message"
   },
   "takeaway": {
-    "emptyTitle": "Your Take Away Cart is Empty",
-    "emptySubtitle": "Browse our menu and click \"Take Away\" on any dish to start your pickup order.",
+    "emptyTitle": "Your Take Away or Delivery Cart is Empty",
+    "emptySubtitle": "Browse our menu and add dishes to start your pickup or delivery order.",
     "browseMenu": "Browse Menu",
     "orderSummary": "Order Summary",
     "each": "each",
@@ -103,7 +103,35 @@
     "paymentMethod": "Payment Method",
     "payCounter": "Pay at Counter",
     "payPaypal": "Pay with PayPal",
-    "confirmCounter": "Confirm Take Away Order"
+    "confirmCounter": "Confirm Take Away Order",
+    "deliveryDetails": "Delivery Details",
+    "pickupOption": "Take Away / Pickup",
+    "deliveryOption": "Home Delivery",
+    "deliveryTime": "Delivery Date & Time",
+    "deliveryAddress": "Delivery Address",
+    "deliveryAddressPlaceholder": "Building name, room number, street, Osaka...",
+    "payCod": "Cash on Delivery",
+    "confirmDelivery": "Confirm Delivery Order"
+  },
+  "orderTracking": {
+    "loading": "Loading your order status...",
+    "notFound": "Order Not Found",
+    "backToOrder": "Back to Order Page",
+    "thankYou": "Thank you,",
+    "orderId": "Order ID:",
+    "orderStatus": "Order Status",
+    "stepReceived": "Order Received",
+    "stepPreparing": "Preparing",
+    "stepOutForDelivery": "Out for Delivery",
+    "stepCompleted": "Completed",
+    "returnHome": "Return to Home"
+  },
+  "pageHero": {
+    "aboutSubtitle": "Authentic Indian heritage & hospitality in the heart of Osaka",
+    "menuSubtitle": "Traditional curries, tandoori classics & handcrafted breads",
+    "contactSubtitle": "Visit us in Dotonbori or reach out for private dining",
+    "bookingSubtitle": "Reserve your table for an unforgettable dining experience",
+    "orderSubtitle": "Freshly prepared in Dotonbori — Take Away or Home Delivery"
   },
   "footer": {
     "contact": "Contact",
@@ -112,7 +140,7 @@
     "weekdays": "Monday - Saturday",
     "sunday": "Sunday",
     "rights": "All Rights Reserved.",
-    "developedBy": "Developed by",
+    "developedBy": "Design and development by",
     "openMaps": "Open in Google Maps →"
   },
   "notFound": {

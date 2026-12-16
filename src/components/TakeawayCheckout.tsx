@@ -4,6 +4,7 @@ import { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { Minus, Plus, Trash2, ShoppingBag } from "lucide-react";
+import { useTranslations } from "next-intl";
 import { useCart } from "./CartContext";
 import { useLanguage } from "./LanguageContext";
 import { MENU_MAP } from "@/data/menu";
@@ -14,6 +15,7 @@ import { TakeawayForm } from "./TakeawayForm";
 export function TakeawayCheckout() {
   const { items, totalJpy, updateQuantity, removeItem, clearCart } = useCart();
   const { locale } = useLanguage();
+  const t = useTranslations("takeaway");
   const [successMessage, setSuccessMessage] = useState<string | null>(null);
 
   if (items.length === 0) {
@@ -21,12 +23,9 @@ export function TakeawayCheckout() {
       <div className="mx-auto max-w-xl rounded-xl border border-slate-200 bg-white p-10 text-center shadow-xs">
         <ShoppingBag className="mx-auto h-12 w-12 text-accent" />
         <h2 className="mt-4 font-serif text-2xl font-bold text-primary">
-          Your Take Away Cart is Empty
+          {t("emptyTitle")}
         </h2>
-        <p className="mt-2 text-sm text-slate-600">
-          Browse our menu and click &ldquo;Take Away&rdquo; on any dish to start
-          your pickup order.
-        </p>
+        <p className="mt-2 text-sm text-slate-600">{t("emptySubtitle")}</p>
         {successMessage && (
           <div className="mt-4 text-left">
             <FormAlert type="success" message={successMessage} />
@@ -35,7 +34,7 @@ export function TakeawayCheckout() {
         <Link
           href={ROUTES.MENU}
           className="mt-6 inline-block rounded-md bg-primary px-6 py-3 text-sm font-bold uppercase tracking-wider text-white hover:bg-primary-light">
-          Browse Menu
+          {t("browseMenu")}
         </Link>
       </div>
     );

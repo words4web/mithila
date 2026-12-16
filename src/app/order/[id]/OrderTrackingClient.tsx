@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import { useParams } from "next/navigation";
 import Link from "next/link";
+import { useTranslations } from "next-intl";
 import {
   CheckCircle2,
   ChefHat,
@@ -37,6 +38,8 @@ const STEPS: { key: OrderStatus; label: string; icon: typeof Clock }[] = [
 
 export function OrderTrackingClient() {
   const { id } = useParams<{ id: string }>();
+  const t = useTranslations("orderTracking");
+  const tTakeaway = useTranslations("takeaway");
   const [order, setOrder] = useState<OrderData | null>(null);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
@@ -71,7 +74,7 @@ export function OrderTrackingClient() {
   if (loading) {
     return (
       <div className="mx-auto max-w-3xl px-4 py-20 text-center text-slate-600">
-        Loading your order status...
+        {t("loading")}
       </div>
     );
   }
@@ -80,13 +83,13 @@ export function OrderTrackingClient() {
     return (
       <div className="mx-auto max-w-xl px-4 py-20 text-center">
         <h1 className="font-serif text-3xl font-bold text-primary">
-          Order Not Found
+          {t("notFound")}
         </h1>
         <p className="mt-3 text-slate-600">{error}</p>
         <Link
           href="/order"
           className="mt-6 inline-block rounded-full bg-primary px-6 py-2.5 text-sm font-semibold text-white hover:bg-primary/90">
-          Back to Order Page
+          {t("backToOrder")}
         </Link>
       </div>
     );
@@ -109,13 +112,15 @@ export function OrderTrackingClient() {
           <div>
             <p className="text-xs font-semibold uppercase tracking-wider text-accent">
               {order.order_type === "delivery"
-                ? "Home Delivery"
-                : "Take Away / Pickup"}
+                ? tTakeaway("deliveryOption")
+                : tTakeaway("pickupOption")}
             </p>
             <h1 className="mt-1 font-serif text-2xl font-bold text-primary sm:text-3xl">
-              Thank you, {order.name}!
+              {t("thankYou")} {order.name}!
             </h1>
-            <p className="mt-1 text-xs text-slate-500">Order ID: {order.id}</p>
+            <p className="mt-1 text-xs text-slate-500">
+              {t("orderId")} {order.id}
+            </p>
           </div>
           <span className="rounded-full bg-primary/10 px-4 py-1.5 text-xs font-bold text-primary">
             {order.payment_status} ({order.payment_method.toUpperCase()})
@@ -125,12 +130,20 @@ export function OrderTrackingClient() {
         {/* Status Stepper */}
         <div className="my-8">
           <h2 className="mb-5 text-sm font-semibold uppercase tracking-wider text-slate-500">
-            Order Status
+            {t("orderStatus")}
           </h2>
           <div className="grid grid-cols-1 gap-4 sm:grid-cols-4">
             {visibleSteps.map((step, idx) => {
               const Icon = step.icon;
               const isDone = idx <= currentStepIndex;
+              const stepLabel =
+                step.key === "RECEIVED"
+                  ? t("stepReceived")
+                  : step.key === "PREPARING"
+                    ? t("stepPreparing")
+                    : step.key === "OUT_FOR_DELIVERY"
+                      ? t("stepOutForDelivery")
+                      : t("stepCompleted");
               return (
                 <div
                   key={step.key}
@@ -140,7 +153,7 @@ export function OrderTrackingClient() {
                       : "border-slate-200 bg-slate-50 text-slate-400"
                   }`}>
                   <Icon className="h-5 w-5 shrink-0" />
-                  <span className="text-xs font-bold">{step.label}</span>
+                  <span className="text-xs font-bold">{stepLabel}</span>
                 </div>
               );
             })}
@@ -154,8 +167,9 @@ export function OrderTrackingClient() {
             <span>
               <strong>
                 {order.order_type === "delivery"
-                  ? "Delivery Time:"
-                  : "Pickup Time:"}
+                  ? tTakeaway("deliveryTime")
+                  : tTakeaway("pickupTime")}
+                :
               </strong>{" "}
               {order.pickup_time}
             </span>
@@ -164,7 +178,8 @@ export function OrderTrackingClient() {
             <div className="flex items-start gap-2">
               <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-primary" />
               <span>
-                <strong>Delivery Address:</strong> {order.delivery_address}
+                <strong>{tTakeaway("deliveryAddress")}:</strong>{" "}
+                {order.delivery_address}
               </span>
             </div>
           )}
@@ -173,7 +188,7 @@ export function OrderTrackingClient() {
         {/* Items */}
         <div className="space-y-3 border-t border-slate-200 pt-5">
           <h2 className="text-sm font-semibold uppercase tracking-wider text-slate-500">
-            Order Summary
+            {tTakeaway("orderSummary")}
           </h2>
           <ul className="divide-y divide-slate-100">
             {order.items.map((item) => (
@@ -190,7 +205,7 @@ export function OrderTrackingClient() {
             ))}
           </ul>
           <div className="flex items-center justify-between border-t border-slate-200 pt-3 text-base font-bold text-primary">
-            <span>Total</span>
+            <span>{tTakeaway("total")}</span>
             <span>¥{order.total_jpy.toLocaleString()}</span>
           </div>
         </div>
@@ -199,7 +214,7 @@ export function OrderTrackingClient() {
           <Link
             href="/"
             className="inline-block rounded-full border border-primary px-6 py-2 text-sm font-semibold text-primary hover:bg-primary hover:text-white transition-colors">
-            Return to Home
+            {t("returnHome")}
           </Link>
         </div>
       </div>

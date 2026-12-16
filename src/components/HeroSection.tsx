@@ -9,7 +9,7 @@ export function HeroSection() {
   const t = useTranslations("hero");
 
   return (
-    <section className="relative flex min-h-[80vh] items-center justify-center overflow-x-clip bg-[#071f17] py-16 text-center text-white sm:py-24 lg:min-h-[92vh]">
+    <section className="relative flex min-h-[460px] w-full items-center justify-center overflow-hidden bg-[#071f17] py-16 text-center text-white sm:py-20 lg:aspect-[5/2] lg:min-h-0">
       <video
         src="/videos/hero.mp4"
         autoPlay

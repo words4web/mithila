@@ -27,14 +27,14 @@ export default function BookingPage() {
           />
           <div className="relative z-10 mx-auto max-w-[1440px] px-4 sm:px-6 lg:px-8">
             <div className="grid items-center gap-10 lg:grid-cols-12">
-              <div className="relative h-full min-h-[480px] overflow-hidden rounded-xl border border-accent/30 shadow-xl lg:col-span-7 lg:min-h-[580px]">
+              <div className="relative h-full min-h-[420px] overflow-hidden rounded-xl border border-accent/30 shadow-xl lg:col-span-7 lg:aspect-[4/3] lg:min-h-0">
                 <video
                   src="/videos/reservation.mp4"
                   autoPlay
                   loop
                   muted
                   playsInline
-                  className="h-full min-h-[480px] w-full object-cover lg:min-h-[580px]"
+                  className="h-full w-full object-cover"
                 />
               </div>
               <div className="rounded-xl border border-slate-200 bg-white p-6 shadow-sm sm:p-8 lg:col-span-5">

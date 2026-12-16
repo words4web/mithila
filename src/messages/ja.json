@@ -88,8 +88,8 @@
     "submit": "送信する"
   },
   "takeaway": {
-    "emptyTitle": "テイクアウトカートは空です",
-    "emptySubtitle": "メニューからお好きな料理の「テイクアウト」をクリックしてご注文ください。",
+    "emptyTitle": "テイクアウト・デリバリーカートは空です",
+    "emptySubtitle": "メニューからお好きな料理を追加して、テイクアウトまたはデリバリーをご注文ください。",
     "browseMenu": "メニューを見る",
     "orderSummary": "ご注文内容",
     "each": "1個",
@@ -103,7 +103,35 @@
     "paymentMethod": "お支払い方法",
     "payCounter": "店頭でお支払い",
     "payPaypal": "PayPalでお支払い",
-    "confirmCounter": "テイクアウト注文を確定"
+    "confirmCounter": "テイクアウト注文を確定",
+    "deliveryDetails": "配達先情報",
+    "pickupOption": "テイクアウト / 受取",
+    "deliveryOption": "デリバリー（配達）",
+    "deliveryTime": "配達希望日時",
+    "deliveryAddress": "配達先住所",
+    "deliveryAddressPlaceholder": "建物名、部屋番号、番地、大阪市...",
+    "payCod": "代金引換",
+    "confirmDelivery": "デリバリー注文を確定"
+  },
+  "orderTracking": {
+    "loading": "注文状況を読み込み中...",
+    "notFound": "注文が見つかりません",
+    "backToOrder": "注文ページに戻る",
+    "thankYou": "ありがとうございます、",
+    "orderId": "注文ID:",
+    "orderStatus": "注文状況",
+    "stepReceived": "注文受付",
+    "stepPreparing": "調理中",
+    "stepOutForDelivery": "配達中",
+    "stepCompleted": "完了",
+    "returnHome": "ホームに戻る"
+  },
+  "pageHero": {
+    "aboutSubtitle": "大阪の中心で味わう本場インドの伝統とおもてなし",
+    "menuSubtitle": "伝統のカレー、タンドール料理＆手作りナン",
+    "contactSubtitle": "道頓堀の店舗へのご来店・貸切のお問い合わせはこちら",
+    "bookingSubtitle": "特別なひとときのためにお席をご予約ください",
+    "orderSubtitle": "道頓堀で作りたて — テイクアウトまたはデリバリー"
   },
   "footer": {
     "contact": "お問い合わせ",
@@ -112,7 +140,7 @@
     "weekdays": "月曜日 - 土曜日",
     "sunday": "日曜日",
     "rights": "All Rights Reserved.",
-    "developedBy": "開発元:",
+    "developedBy": "デザイン・開発:",
     "openMaps": "Google マップで開く →"
   },
   "notFound": {

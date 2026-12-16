@@ -2,8 +2,9 @@
 
 import { useEffect, useState } from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { usePathname } from "next/navigation";
-import { Phone, Utensils } from "lucide-react";
+import { Phone } from "lucide-react";
 import { RESTAURANT_INFO } from "@/data/restaurant";
 import { ROUTES } from "@/constants/routes";
 import { NavLinks } from "@/components/navigation/NavLinks";
@@ -27,7 +28,7 @@ export function Navbar() {
           ? "border-white/10 bg-primary/95 py-2.5 shadow-lg backdrop-blur-md"
           : "border-transparent bg-primary/90 py-3.5 backdrop-blur-sm"
       }`}>
-      <div className="mx-auto flex max-w-7xl items-center justify-between px-2 lg:px-8">
+      <div className="mx-auto flex max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
         <Link
           href={ROUTES.HOME}
           onClick={(e) => {
@@ -37,9 +38,14 @@ export function Navbar() {
             }
           }}
           className="group flex items-center gap-2.5 text-white transition-colors">
-          <span className="hidden h-9 w-9 items-center justify-center rounded-full bg-accent/15 text-accent transition-transform group-hover:scale-105 lg:flex">
-            <Utensils className="h-5 w-5" />
-          </span>
+          <Image
+            src="/img/brand/logo.webp"
+            alt={RESTAURANT_INFO.shortName}
+            width={96}
+            height={96}
+            className="h-20 w-20 rounded-full object-cover transition-transform group-hover:scale-105 sm:h-24 sm:w-24"
+            priority
+          />
           <span className="whitespace-nowrap font-serif text-xl font-bold tracking-wider text-accent">
             <span className="sm:hidden">MITHILA</span>
             <span className="hidden sm:inline">
