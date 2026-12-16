@@ -133,6 +133,20 @@
     "bookingSubtitle": "Reserve your table for an unforgettable dining experience",
     "orderSubtitle": "Freshly prepared in Dotonbori — Take Away or Home Delivery"
   },
+  "faq": {
+    "eyebrow": "FAQ",
+    "title": "Frequently Asked Questions",
+    "q1": "Where is Mithila Indian Restaurant located in Osaka?",
+    "a1": "Mithila Indian Restaurant is located in Dotonbori, Chuo-ku, Osaka, just a short walk from Namba Station.",
+    "q2": "Do you offer Home Delivery and Take Away in Osaka?",
+    "a2": "Yes, you can order online for both Take Away / Pickup at our Dotonbori restaurant and Home Delivery across Osaka.",
+    "q3": "What are your opening hours?",
+    "a3": "We are open daily from 9:00 AM to 11:00 PM (JST) for breakfast, lunch, and dinner.",
+    "q4": "Do you have vegetarian and vegan Indian food options?",
+    "a4": "Yes, we offer a wide selection of authentic vegetarian and vegan curries, lentil dishes, and freshly baked breads.",
+    "q5": "Can I book a table online for groups or dinner?",
+    "a5": "Yes, you can reserve a table online anytime using our Book A Table form for couples, families, or group dining."
+  },
   "footer": {
     "contact": "Contact",
     "opening": "Opening",

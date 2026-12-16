@@ -3,6 +3,7 @@ import { MenuSection } from "@/components/MenuSection";
 import { BookingForm } from "@/components/BookingForm";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { RevealOnScroll } from "@/components/RevealOnScroll";
+import { FaqSection } from "@/components/FaqSection";
 
 export default function HomePage() {
   return (
@@ -39,6 +40,10 @@ export default function HomePage() {
             </div>
           </div>
         </section>
+      </RevealOnScroll>
+
+      <RevealOnScroll>
+        <FaqSection />
       </RevealOnScroll>
     </>
   );
