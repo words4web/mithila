@@ -29,6 +29,15 @@ export const metadata: Metadata = {
     template: `%s | ${RESTAURANT_INFO.name}`,
   },
   description: RESTAURANT_INFO.description,
+  alternates: {
+    canonical: `${RESTAURANT_INFO.website}/en`,
+    languages: {
+      en: `${RESTAURANT_INFO.website}/en`,
+      ja: `${RESTAURANT_INFO.website}/ja`,
+      hi: `${RESTAURANT_INFO.website}/hi`,
+      "x-default": `${RESTAURANT_INFO.website}/en`,
+    },
+  },
   keywords: [
     "mithila",
     "mithila indian restaurant",

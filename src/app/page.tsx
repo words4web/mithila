@@ -1,6 +1,7 @@
 import { HeroSection } from "@/components/HeroSection";
 import { MenuSection } from "@/components/MenuSection";
 import { BookingForm } from "@/components/BookingForm";
+import { BookingSectionHeading } from "@/components/BookingSectionHeading";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { RevealOnScroll } from "@/components/RevealOnScroll";
 import { FaqSection } from "@/components/FaqSection";
@@ -29,12 +30,7 @@ export default function HomePage() {
                 />
               </div>
               <div className="w-full rounded-xl bg-white p-5 text-slate-900 shadow-xl sm:p-6 lg:col-span-5 lg:rounded-l-none">
-                <SectionHeading
-                  eyebrow="Reservation"
-                  title="Book A Table Online"
-                  align="left"
-                  className="mb-4"
-                />
+                <BookingSectionHeading />
                 <BookingForm />
               </div>
             </div>

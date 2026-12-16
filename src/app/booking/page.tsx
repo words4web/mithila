@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { PageHero } from "@/components/PageHero";
 import { BookingForm } from "@/components/BookingForm";
-import { SectionHeading } from "@/components/ui/SectionHeading";
+import { BookingSectionHeading } from "@/components/BookingSectionHeading";
 import { RevealOnScroll } from "@/components/RevealOnScroll";
 
 export const metadata: Metadata = {
@@ -38,12 +38,7 @@ export default function BookingPage() {
                 />
               </div>
               <div className="rounded-xl border border-slate-200 bg-white p-6 shadow-sm sm:p-8 lg:col-span-5">
-                <SectionHeading
-                  eyebrow="Reservation"
-                  title="Book A Table Online"
-                  align="left"
-                  className="mb-6"
-                />
+                <BookingSectionHeading />
                 <BookingForm />
               </div>
             </div>
