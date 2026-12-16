@@ -39,7 +39,7 @@
       "Lunch": { "label": "Lunch", "subtitle": "Daytime" },
       "Dinner": { "label": "Dinner", "subtitle": "Evening" },
       "Beverages": { "label": "Beverages", "subtitle": "Drinks" },
-      "Deserts": { "label": "Deserts", "subtitle": "Sweet" }
+      "Deserts": { "label": "Desserts", "subtitle": "Sweet" }
     }
   },
   "about": {

@@ -16,6 +16,7 @@ export function HeroSection() {
         loop
         muted
         playsInline
+        aria-label="Tandoori chicken and kebabs grilled at Mithila Indian Restaurant, Dotonbori, Osaka"
         className="absolute inset-0 z-0 h-full w-full object-cover"
       />
       <div className="absolute inset-0 z-[1] bg-gradient-to-b from-[#071f17]/55 via-[#071f17]/40 to-[#071f17]/65" />

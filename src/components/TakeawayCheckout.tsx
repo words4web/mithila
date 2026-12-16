@@ -56,7 +56,7 @@ export function TakeawayCheckout() {
                   <div className="relative h-24 w-24 shrink-0 overflow-hidden rounded-xl bg-slate-100">
                     <Image
                       src={`/img/dishes/${item.src}`}
-                      alt={item.name}
+                      alt={`${item.name} — Mithila Indian Restaurant Osaka`}
                       fill
                       sizes="96px"
                       className="object-cover"

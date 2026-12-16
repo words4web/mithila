@@ -41,7 +41,7 @@ export function AboutSection({
           <div className="relative grid grid-cols-2 gap-4">
             <div className="overflow-hidden rounded-2xl border border-accent/20 shadow-lg">
               <Image
-                src="/img/brand/about-1.jpg"
+                src="/img/brand/mithila-osaka-interior.jpg"
                 alt="Mithila Indian Restaurant Interior in Dotonbori, Osaka"
                 width={400}
                 height={400}
@@ -50,7 +50,7 @@ export function AboutSection({
             </div>
             <div className="mt-6 overflow-hidden rounded-2xl shadow-md">
               <Image
-                src="/img/brand/about-2.jpg"
+                src="/img/brand/mithila-indian-dishes-osaka.jpg"
                 alt="Authentic Indian Dishes at Mithila Restaurant, Osaka"
                 width={400}
                 height={400}
@@ -59,7 +59,7 @@ export function AboutSection({
             </div>
             <div className="overflow-hidden rounded-2xl shadow-md">
               <Image
-                src="/img/brand/about-3.jpg"
+                src="/img/brand/mithila-indian-curries-osaka.jpg"
                 alt="Freshly Prepared Indian Curries at Mithila, Osaka"
                 width={400}
                 height={400}
@@ -68,7 +68,7 @@ export function AboutSection({
             </div>
             <div className="mt-6 overflow-hidden rounded-2xl shadow-md">
               <Image
-                src="/img/brand/about-4.jpg"
+                src="/img/brand/mithila-dining-experience-osaka.jpg"
                 alt="Indian Dining Experience at Mithila Restaurant, Osaka"
                 width={400}
                 height={400}
